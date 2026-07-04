@@ -1,0 +1,397 @@
+/* kampaladelivery.com — dispatch-board design system v2
+   ink hero band · Uganda-flag yellow signage · hazard-stripe motif
+   WhatsApp green appears ONLY on order buttons */
+
+:root {
+  --ink: #16140d;
+  --ink-soft: #232015;
+  --paper: #faf7ef;
+  --card: #ffffff;
+  --yellow: #f7c11e;
+  --yellow-deep: #dfa908;
+  --grey: #6e6858;
+  --grey-onink: #b6ae9c;
+  --line: #e7e1d0;
+  --wa: #1da851;
+  --wa-dark: #15803d;
+  --display: "Archivo", sans-serif;
+  --body: "IBM Plex Sans", sans-serif;
+  --mono: "IBM Plex Mono", monospace;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--body);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.65;
+  padding-bottom: 84px; /* room for sticky CTA on mobile */
+}
+
+main { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-stretch: 115%;
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+h2 { font-size: 1.45rem; margin-bottom: 1.1rem; }
+
+.kicker {
+  display: block;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--yellow-deep);
+  margin-bottom: 6px;
+}
+
+section { margin: 3.5rem 0; }
+
+/* ---------- hazard stripe motif ---------- */
+.stripe {
+  height: 8px;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--yellow) 0 14px,
+    var(--ink) 14px 28px
+  );
+}
+
+/* ---------- header ---------- */
+.bar {
+  background: var(--ink);
+  color: var(--paper);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 22px;
+  flex-wrap: wrap;
+}
+.logo {
+  font-family: var(--display);
+  font-weight: 900;
+  font-stretch: 115%;
+  font-size: 1.08rem;
+  letter-spacing: 0.02em;
+  color: var(--paper);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.logo span { color: var(--yellow); }
+.bar nav { display: flex; gap: 20px; }
+.bar nav a {
+  color: var(--grey-onink);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.bar nav a:hover, .bar nav a:focus-visible { color: var(--paper); border-bottom-color: var(--yellow); }
+
+/* ---------- hero band ---------- */
+.hero {
+  background:
+    radial-gradient(90rem 30rem at 85% -20%, rgba(247, 193, 30, 0.14), transparent 55%),
+    var(--ink);
+  color: var(--paper);
+  padding: 4.2rem 22px 3.6rem;
+}
+.hero-inner { max-width: 760px; margin: 0 auto; }
+
+.stamp {
+  display: inline-block;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  color: var(--ink);
+  background: var(--yellow);
+  padding: 6px 12px;
+  border-radius: 4px;
+  transform: rotate(-1.2deg);
+  box-shadow: 3px 3px 0 rgba(247, 193, 30, 0.25);
+  margin-bottom: 1.4rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.3rem, 8vw, 4rem);
+  margin-bottom: 1.1rem;
+}
+.hero h1 em {
+  font-style: normal;
+  color: var(--yellow);
+  box-shadow: inset 0 -0.12em 0 var(--yellow-deep);
+}
+.hero .sub {
+  font-size: 1.08rem;
+  color: var(--grey-onink);
+  max-width: 56ch;
+  margin-bottom: 1.8rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero-inner > * {
+    animation: rise 0.5s ease-out both;
+  }
+  .hero-inner > *:nth-child(2) { animation-delay: 0.06s; }
+  .hero-inner > *:nth-child(3) { animation-delay: 0.12s; }
+  .hero-inner > *:nth-child(4) { animation-delay: 0.18s; }
+  .hero-inner > *:nth-child(5) { animation-delay: 0.24s; }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+
+/* ---------- the one green thing ---------- */
+.wa-btn, .wa-sticky {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--wa);
+  color: #fff;
+  font-family: var(--display);
+  font-weight: 800;
+  font-stretch: 110%;
+  font-size: 1.02rem;
+  text-decoration: none;
+  padding: 15px 26px;
+  border-radius: 8px;
+  border-bottom: 3px solid var(--wa-dark);
+  transition: transform 0.12s, background 0.15s;
+}
+.wa-btn svg, .wa-sticky svg { width: 20px; height: 20px; flex: none; }
+.wa-btn:hover, .wa-btn:focus-visible,
+.wa-sticky:hover, .wa-sticky:focus-visible { background: var(--wa-dark); transform: translateY(-1px); }
+.wa-btn:focus-visible, .wa-sticky:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+.trust {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--grey-onink);
+  margin-top: 1rem;
+}
+
+/* ---------- service cards ---------- */
+.card-grid { display: grid; gap: 18px; }
+.card {
+  position: relative;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: 5px 5px 0 var(--line);
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+.card:hover, .card:focus-visible {
+  box-shadow: 6px 6px 0 var(--yellow);
+  transform: translate(-1px, -1px);
+}
+.card:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.card .icon {
+  display: grid;
+  place-items: center;
+  width: 52px; height: 52px;
+  background: var(--yellow);
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+.card .icon svg { width: 28px; height: 28px; color: var(--ink); }
+.card h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.card p { color: var(--grey); font-size: 0.95rem; margin-bottom: 14px; }
+.card .go {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--yellow);
+  padding-bottom: 2px;
+}
+
+/* ---------- how it works ---------- */
+.steps ol { list-style: none; display: grid; gap: 0; }
+.steps li {
+  counter-increment: step;
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 2px 18px;
+  align-items: start;
+  padding-bottom: 22px;
+}
+.steps li::before {
+  content: counter(step, decimal-leading-zero);
+  grid-row: span 2;
+  font-family: var(--mono);
+  font-weight: 500;
+  font-size: 0.95rem;
+  background: var(--ink);
+  color: var(--yellow);
+  width: 48px; height: 48px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 1;
+}
+/* dotted connector between step numbers */
+.steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 23px; top: 48px; bottom: 0;
+  border-left: 2px dotted var(--line);
+}
+.steps li strong {
+  font-family: var(--display);
+  font-stretch: 110%;
+  text-transform: uppercase;
+  font-size: 1rem;
+  padding-top: 2px;
+}
+.steps li span { color: var(--grey); font-size: 0.95rem; }
+
+/* ---------- examples + price note ---------- */
+.examples ul {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 1.2rem;
+}
+.examples li {
+  background: var(--card);
+  border: 1.5px solid var(--line);
+  border-left: 4px solid var(--yellow);
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+}
+.pricenote {
+  font-size: 0.9rem;
+  color: var(--grey);
+  background: rgba(247, 193, 30, 0.12);
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+/* ---------- area chips ---------- */
+.chips { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
+.chips li {
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  background: var(--card);
+}
+.chips li { padding: 6px 16px; }
+.chips.linked li { padding: 0; }
+.chips.linked a {
+  display: inline-block;
+  padding: 6px 16px;
+  color: var(--ink);
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background 0.12s;
+}
+.chips.linked a:hover, .chips.linked a:focus-visible { background: var(--yellow); }
+.chips.linked a:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+
+.related h2 { margin-top: 2.4rem; }
+
+/* ---------- FAQ ---------- */
+.faq-list {
+  background: var(--card);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius);
+  box-shadow: 5px 5px 0 var(--line);
+  padding: 6px 22px;
+}
+.faq details { border-bottom: 1px solid var(--line); padding: 15px 0; }
+.faq details:last-child { border-bottom: none; }
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::before {
+  content: "▸";
+  color: var(--yellow-deep);
+  font-size: 0.9em;
+  transition: transform 0.15s;
+}
+.faq details[open] summary::before { transform: rotate(90deg); }
+.faq summary:focus-visible { outline: 2px solid var(--yellow-deep); outline-offset: 3px; border-radius: 4px; }
+.faq p { color: var(--grey); padding: 10px 0 4px 22px; max-width: 62ch; }
+
+/* ---------- footer ---------- */
+footer {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 40px 22px 100px;
+}
+footer > * { max-width: 760px; margin-left: auto; margin-right: auto; }
+.logo.small { display: block; font-size: 1rem; margin-bottom: 0.6rem; }
+footer .tag { color: var(--grey-onink); margin-bottom: 1.6rem; font-size: 0.95rem; }
+.footnav { display: grid; gap: 22px; margin-bottom: 2rem; }
+.footnav strong {
+  display: block;
+  font-family: var(--mono);
+  font-weight: 500;
+  color: var(--yellow);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 8px;
+}
+.footnav a {
+  color: var(--grey-onink);
+  text-decoration: none;
+  font-size: 0.84rem;
+  margin-right: 14px;
+  line-height: 2;
+  transition: color 0.12s;
+}
+.footnav a:hover, .footnav a:focus-visible { color: var(--yellow); }
+.fine {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  color: var(--grey-onink);
+  border-top: 1px solid var(--ink-soft);
+  padding-top: 18px;
+}
+
+/* ---------- sticky WhatsApp bar (mobile) ---------- */
+.wa-sticky {
+  position: fixed;
+  left: 14px; right: 14px; bottom: 14px;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(22, 20, 13, 0.35);
+  z-index: 10;
+}
+
+/* ---------- desktop ---------- */
+@media (min-width: 780px) {
+  .card-grid { grid-template-columns: repeat(3, 1fr); }
+  .footnav { grid-template-columns: repeat(3, 1fr); }
+  .wa-sticky { left: auto; right: 28px; bottom: 28px; }
+  body { padding-bottom: 0; }
+  footer { padding-bottom: 48px; }
+}

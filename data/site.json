@@ -1,0 +1,133 @@
+{
+  "site": {
+    "name": "Kampala Delivery",
+    "domain": "https://kampaladelivery.com",
+    "whatsapp": "2567XXXXXXXX",
+    "tagline": "Same-day delivery across Kampala, one WhatsApp message away.",
+    "hours": "7:00am – 10:00pm, every day"
+  },
+  "locations": [
+    { "slug": "ntinda", "name": "Ntinda", "nearby": ["bukoto", "naguru", "kira"] },
+    { "slug": "kololo", "name": "Kololo", "nearby": ["nakasero", "naguru", "bugolobi"] },
+    { "slug": "bugolobi", "name": "Bugolobi", "nearby": ["muyenga", "kololo", "naguru"] },
+    { "slug": "naguru", "name": "Naguru", "nearby": ["ntinda", "kololo", "bukoto"] },
+    { "slug": "muyenga", "name": "Muyenga", "nearby": ["bugolobi", "makindye", "kololo"] },
+    { "slug": "bukoto", "name": "Bukoto", "nearby": ["ntinda", "naguru", "kololo"] },
+    { "slug": "kira", "name": "Kira", "nearby": ["najjera", "ntinda", "bukoto"] },
+    { "slug": "najjera", "name": "Najjera", "nearby": ["kira", "ntinda", "bukoto"] },
+    { "slug": "nakasero", "name": "Nakasero", "nearby": ["kololo", "naguru", "bugolobi"] },
+    { "slug": "makindye", "name": "Makindye", "nearby": ["muyenga", "bugolobi", "nakasero"] }
+  ],
+  "services": [
+    {
+      "slug": "gas-delivery",
+      "name": "Gas Cylinder Delivery",
+      "short": "Gas refills",
+      "chip": "GAS",
+      "keyword": "gas cylinder delivery",
+      "heroVerb": "Out of cooking gas",
+      "heroPromise": "A full cylinder at your door, usually within the hour.",
+      "description": "Same-day LPG refills and cylinder swaps delivered to your home or business. All major brands: Shell Gas, Total, Stabex, Oryx and Hass — 6kg, 12kg and 13kg cylinders.",
+      "orderExamples": [
+        "13kg Shell Gas refill",
+        "6kg Total cylinder swap",
+        "New cylinder + regulator + hose",
+        "12kg Oryx refill for a restaurant"
+      ],
+      "priceNote": "You pay the normal refill price plus a delivery fee of UGX 3,000–8,000 depending on distance. The rider confirms the total on WhatsApp before setting off.",
+      "faqs": [
+        {
+          "q": "How fast can gas be delivered in {location}?",
+          "a": "Most gas deliveries in {location} arrive within 45–90 minutes during business hours. Message us on WhatsApp with your cylinder size and brand, and we confirm the exact time before dispatch."
+        },
+        {
+          "q": "Which gas brands can I order in {location}?",
+          "a": "Shell Gas, Total, Stabex, Oryx and Hass are all available for delivery in {location}, in 6kg, 12kg and 13kg sizes. If you use a different brand, ask on WhatsApp and we will check availability."
+        },
+        {
+          "q": "Do I need to have an empty cylinder to exchange?",
+          "a": "For a standard refill, yes — the rider collects your empty cylinder and hands you a full one of the same brand and size. If you are starting fresh, we can deliver a new cylinder with a regulator and hose pipe."
+        },
+        {
+          "q": "How do I pay for gas delivery?",
+          "a": "MTN Mobile Money, Airtel Money, or cash on delivery. You only pay once the cylinder is in your hands."
+        }
+      ]
+    },
+    {
+      "slug": "water-delivery",
+      "name": "Bottled Water Delivery",
+      "short": "Water bottles",
+      "chip": "WATER",
+      "keyword": "water delivery",
+      "heroVerb": "Out of drinking water",
+      "heroPromise": "Full dispenser bottles delivered the same day.",
+      "description": "Same-day delivery of 18.9L dispenser bottles and packaged drinking water to homes and offices. Rwenzori, Aquafina, Highland and other major brands, single bottles or standing weekly orders.",
+      "orderExamples": [
+        "2 × 18.9L Rwenzori dispenser bottles",
+        "Weekly office order — 6 bottles every Monday",
+        "1 carton of 500ml bottles for an event",
+        "Dispenser bottle swap (empty for full)"
+      ],
+      "priceNote": "You pay the normal bottle price plus a delivery fee of UGX 2,000–6,000 depending on distance and quantity. Standing weekly orders get the delivery fee reduced or waived.",
+      "faqs": [
+        {
+          "q": "How fast is water delivered in {location}?",
+          "a": "Single-bottle orders in {location} typically arrive within 1–2 hours during business hours. Office and bulk orders are best scheduled a day ahead so we can guarantee your preferred time."
+        },
+        {
+          "q": "Do you swap empty dispenser bottles in {location}?",
+          "a": "Yes. The rider collects your empty 18.9L bottles and replaces them with full sealed ones of the same brand, so you never pay for new bottles unnecessarily."
+        },
+        {
+          "q": "Can my office in {location} get water on a schedule?",
+          "a": "Yes — tell us how many bottles you use per week and your preferred delivery day, and we set up a standing order so water arrives before you run out."
+        },
+        {
+          "q": "How do I pay for water delivery?",
+          "a": "MTN Mobile Money, Airtel Money, or cash on delivery. Offices on standing orders can pay weekly or monthly."
+        }
+      ]
+    },
+    {
+      "slug": "pharmacy-delivery",
+      "name": "Pharmacy & Medicine Delivery",
+      "short": "Pharmacy",
+      "chip": "PHARMA",
+      "keyword": "pharmacy delivery",
+      "heroVerb": "Need medicine",
+      "heroPromise": "Delivered discreetly from a licensed pharmacy near you.",
+      "description": "Same-day delivery of over-the-counter medicine, prescriptions, baby care and health essentials from licensed pharmacies. Send a photo of your prescription or a simple list on WhatsApp.",
+      "orderExamples": [
+        "Painkillers, flu tablets and vitamin C",
+        "A prescription (send a photo on WhatsApp)",
+        "Baby formula and diapers",
+        "First-aid kit restock"
+      ],
+      "priceNote": "You pay the pharmacy's normal price plus a delivery fee of UGX 3,000–8,000 depending on distance. The pharmacy confirms item prices on WhatsApp before the rider sets off.",
+      "faqs": [
+        {
+          "q": "How fast is medicine delivered in {location}?",
+          "a": "Most pharmacy orders in {location} arrive within 1–2 hours during business hours. Urgent orders are prioritised — tell us on WhatsApp if it is time-sensitive."
+        },
+        {
+          "q": "Can I order prescription medicine in {location}?",
+          "a": "Yes, for items that require a prescription you simply send a clear photo of a valid prescription on WhatsApp. The dispensing pharmacy reviews it before the order is packed. Some medicines cannot legally be dispensed without a prescription."
+        },
+        {
+          "q": "Is pharmacy delivery confidential?",
+          "a": "Yes. Orders are packed sealed at the pharmacy and the rider does not know the contents. Your details are only shared with the dispensing pharmacy."
+        },
+        {
+          "q": "How do I pay for pharmacy delivery?",
+          "a": "MTN Mobile Money, Airtel Money, or cash on delivery, once your order arrives."
+        }
+      ]
+    }
+  ],
+  "howItWorks": [
+    { "title": "Message us on WhatsApp", "text": "Send what you need and your location — text, voice note or a photo all work." },
+    { "title": "We confirm the price", "text": "You get the item price and delivery fee upfront. No surprises, no hidden charges." },
+    { "title": "A rider delivers it", "text": "Pay by Mobile Money or cash when it arrives. Most orders land within the hour." }
+  ]
+}
